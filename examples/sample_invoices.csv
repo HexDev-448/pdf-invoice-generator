@@ -1,0 +1,4 @@
+invoice_number,invoice_date,due_date,client_name,client_email,client_address,item_description,quantity,unit_price,tax_rate
+INV-1001,2026-06-16,2026-06-30,Acme LLC,billing@acme.com,"123 Market Street, New York, NY",Website maintenance,2,150,0.08
+INV-1002,2026-06-16,2026-07-01,Bright Studio,hello@brightstudio.com,"88 King Road, Los Angeles, CA",Monthly design support,1,450,0.08
+INV-1003,2026-06-16,2026-07-05,Northwind Traders,accounts@northwind.com,"45 Lake Avenue, Chicago, IL",Data cleanup service,3,120,0.08
